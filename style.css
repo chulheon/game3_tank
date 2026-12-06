@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+    background: linear-gradient(135deg, #1e2b18 0%, #2d4225 100%);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+.game-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px;
+}
+
+.game-header h1 {
+    font-size: 26px;
+    color: #ffe066;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.stage-badge {
+    background: #4caf50;
+    color: #fff;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 15px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.canvas-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1280px;
+    aspect-ratio: 1280 / 800;
+    border: 4px solid #3d5a30;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #7ec850;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.overlay.hidden {
+    display: none;
+}
+
+.overlay-box {
+    background: #23331d;
+    border: 3px solid #8bc34a;
+    border-radius: 16px;
+    padding: 32px 40px;
+    text-align: center;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.overlay-box h2 {
+    font-size: 28px;
+    color: #ffe066;
+    margin-bottom: 12px;
+}
+
+.overlay-box p {
+    font-size: 16px;
+    color: #e0f2d8;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.btn {
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    padding: 12px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+    box-shadow: 0 4px 0 #cc7a00;
+}
+
+.btn:hover {
+    background: #ffa726;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #cc7a00;
+}
+
+.controls-guide {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    color: #dcedc8;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.key {
+    background: #455a64;
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    border-bottom: 2px solid #263238;
+    margin-right: 4px;
+}

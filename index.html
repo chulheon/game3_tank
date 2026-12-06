@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>탱크 대작전 - 스테이지 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🛡️ 탱크 대작전</h1>
+            <div class="stage-badge">STAGE 1 : 푸른 초원</div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="1280" height="800"></canvas>
+
+            <!-- 시작 / 클리어 / 게임오버 오버레이 -->
+            <div id="overlay" class="overlay">
+                <div class="overlay-box">
+                    <h2 id="overlayTitle">탱크 대작전!</h2>
+                    <p id="overlayDesc">초원의 적 탱크를 물리치고 1스테이지를 클리어하세요!</p>
+                    <button id="startBtn" class="btn">게임 시작</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="controls-guide">
+            <div class="control-item"><span class="key">방향키 / WASD</span> 4방향 이동</div>
+            <div class="control-item"><span class="key">Ctrl</span> + 이동 : MP 사용 부스터</div>
+            <div class="control-item"><span class="key">Space</span> 총알 발사 (재장전 1.5초)</div>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
